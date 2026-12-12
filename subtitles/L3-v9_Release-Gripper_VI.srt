@@ -1,0 +1,80 @@
+1
+00:00:00,250 --> 00:00:05,580
+Lúc nãy Ultra đã kẹp được chướng ngại vật, nhưng đến vạch đích thì không thả ra được.
+
+2
+00:00:07,960 --> 00:00:11,100
+Chúng ta vẫn cần viết lệnh để mở tay kẹp.
+
+3
+00:00:11,260 --> 00:00:14,780
+Ở đây, ta có thể dùng một phím khác để làm việc đó.
+
+4
+00:00:14,780 --> 00:00:21,100
+Dùng phím X để thả tay kẹp nhé! Đặt tham số là 0 thì tay kẹp sẽ mở.
+
+5
+00:00:21,140 --> 00:00:24,640
+Ý hay đấy! Bây giờ, ta cùng viết chương trình.
+
+6
+00:00:25,280 --> 00:00:27,840
+Bắt đầu với câu lệnh điều kiện.
+
+7
+00:00:27,840 --> 00:00:34,550
+Cả phím tam giác và phím X đều điều khiển tay kẹp trong cùng một khối lệnh điều kiện, nên ta cần dùng elif.
+
+8
+00:00:35,840 --> 00:00:38,790
+Gõ elif key == "cross":
+
+9
+00:00:39,720 --> 00:00:41,480
+Xuống dòng.
+
+10
+00:00:41,720 --> 00:00:43,680
+Gõ bốn dấu cách.
+
+11
+00:00:43,680 --> 00:00:47,700
+Gõ MA1.set_angle(0)
+
+12
+00:00:47,700 --> 00:00:48,560
+Xong!
+
+13
+00:00:48,560 --> 00:00:51,200
+Tải chương trình xuống và xem kết quả.
+
+14
+00:00:51,200 --> 00:00:52,700
+Nhấn phím X.
+
+15
+00:00:52,700 --> 00:00:54,760
+Tay kẹp mở ra.
+
+16
+00:00:54,860 --> 00:00:58,920
+Giờ đến lượt các em, nhưng lần này thử thách khó hơn đấy.
+
+17
+00:00:59,400 --> 00:01:04,820
+Điều khiển Ultra chuyển khối màu xanh lá từ khu vực A ở đây sang khu vực B.
+
+18
+00:01:05,220 --> 00:01:07,280
+Sau đó đi đến vạch đích.
+
+19
+00:01:07,280 --> 00:01:13,120
+Nhiệm vụ: Viết chương trình điều khiển Ultra hoàn thành thử thách bản đồ M2.
+
+20
+00:01:13,520 --> 00:01:18,380
+Lưu ý: Đặt khối màu xanh lá vào khu vực A trước khi bắt đầu thử thách.
+
