@@ -1,6 +1,6 @@
-# Buggy Ultra · Bài 3: Tay kẹp của Ultra (Vietnamese)
+# AlphaPi Ultra · Bài 3: Tay kẹp của Ultra (Vietnamese)
 
-Walnut Education's Buggy Ultra (Python) Lesson 3, localized into Vietnamese for primary and secondary schools in Vietnam.
+Walnut Education's AlphaPi Ultra (Python) Lesson 3, localized into Vietnamese for primary and secondary schools in Vietnam.
 
 **Play the lesson:** https://sharonsim.github.io/ultra-lesson3-vietnamese/
 
