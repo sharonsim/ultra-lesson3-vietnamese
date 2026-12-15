@@ -11,7 +11,7 @@ Chúng ta vẫn cần viết lệnh để mở tay kẹp.
 Ở đây, ta có thể dùng một phím khác để làm việc đó.
 
 4
-00:00:14,780 --> 00:00:20,070
+00:00:14,780 --> 00:00:20,360
 Dùng phím X để thả tay kẹp nhé! Đặt tham số là 0 thì tay kẹp sẽ mở.
 
 5
