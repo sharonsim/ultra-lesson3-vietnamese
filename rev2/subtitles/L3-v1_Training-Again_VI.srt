@@ -1,0 +1,28 @@
+1
+00:00:00,250 --> 00:00:04,800
+Hôm nay, chúng ta sẽ luyện tập điều khiển Ultra di chuyển chướng ngại vật.
+
+2
+00:00:04,920 --> 00:00:08,060
+Hả? Ultra còn mang được đồ vật nữa ạ?
+
+3
+00:00:08,060 --> 00:00:12,300
+Ha ha, tất nhiên rồi! Nhưng trước tiên, chúng ta cần lắp tay kẹp.
+
+4
+00:00:12,300 --> 00:00:14,610
+Nhìn này, nó đây.
+
+5
+00:00:15,340 --> 00:00:17,880
+Bộ lắp ráp của em đâu có tay kẹp nào như thế!
+
+6
+00:00:17,880 --> 00:00:19,780
+Tay kẹp được lắp từ những chi tiết này.
+
+7
+00:00:19,780 --> 00:00:23,080
+Hãy tìm chúng và làm theo các bước của thầy nhé!
+

@@ -4,6 +4,16 @@ Walnut Education's AlphaPi Ultra (Python) Lesson 3, localized into Vietnamese fo
 
 **Play the lesson:** https://sharonsim.github.io/ultra-lesson3-vietnamese/
 
+## Revision 2 of Lesson 3 - 15 Dec 2026
+
+**Play revision 2:** https://sharonsim.github.io/ultra-lesson3-vietnamese/rev2/ (files in `rev2/`). The first revision stays at the main link above, so the two can be compared.
+
+- "Release Gripper" video, 0:21: Dr. Tony's "Ý hay đấy!" no longer jumps up to a boy's voice. Every line is now checked to stay inside its character's own voice.
+- "Write Program" video: "Nhấn phím tam giác. / Tay kẹp chuyển động rồi! / Các bạn cũng thử làm nhé!" are spoken by Woody, as in the English original (they were in Dr. Tony's voice).
+- `elif` is read aloud as "else if". The subtitle and the code still show `elif`.
+- Two-line subtitles now break at a comma or between phrases, never in the middle of a phrase.
+- "v.v." in one subtitle is written out as "và nhiều loại khác", the words the voice says.
+
 ## Revision of Lesson 3 - 15 Dec 2026
 
 - Livelier voices: Dr. Tony and Woody now rise and fall more like the English originals (from 73% and 58% of the English pitch range to 88% and 79%).

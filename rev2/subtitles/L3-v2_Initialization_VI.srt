@@ -1,0 +1,52 @@
+1
+00:00:00,250 --> 00:00:04,330
+Trước khi lắp ráp, chúng ta cần khởi tạo chi tiết màu trắng này.
+
+2
+00:00:05,080 --> 00:00:07,680
+Lấy ra một sợi dây cáp như thế này.
+
+3
+00:00:07,680 --> 00:00:10,550
+Cắm một đầu dây vào chi tiết màu trắng.
+
+4
+00:00:11,240 --> 00:00:14,630
+Cắm đầu còn lại vào cổng P1 trên Ultra.
+
+5
+00:00:15,640 --> 00:00:19,160
+Bây giờ chi tiết màu trắng đã được nối với Ultra.
+
+6
+00:00:19,160 --> 00:00:22,340
+Tiếp theo, các em không cần viết lệnh nào cả.
+
+7
+00:00:22,340 --> 00:00:25,640
+Chỉ cần tải xuống chương trình khởi tạo có sẵn.
+
+8
+00:00:29,920 --> 00:00:33,850
+Đầu tiên, hãy xem chi tiết màu trắng có tự quay không.
+
+9
+00:00:34,380 --> 00:00:38,690
+Nếu nó đã ở sẵn vị trí ban đầu, chuyển động có thể không rõ.
+
+10
+00:00:39,540 --> 00:00:42,810
+Khi đó, hãy nhẹ nhàng xoay nó bằng tay.
+
+11
+00:00:42,840 --> 00:00:46,790
+Rồi quan sát xem nó có quay về vị trí ban đầu không.
+
+12
+00:00:46,940 --> 00:00:50,810
+Nếu nó tự quay về, nghĩa là chương trình khởi tạo đã hoạt động.
+
+13
+00:00:52,220 --> 00:00:58,160
+Nhiệm vụ: Nối chi tiết màu trắng với Ultra và tải xuống chương trình khởi tạo có sẵn.
+

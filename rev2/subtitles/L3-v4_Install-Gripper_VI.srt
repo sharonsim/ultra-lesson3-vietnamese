@@ -1,0 +1,52 @@
+1
+00:00:00,250 --> 00:00:03,060
+Yeah! Lắp xong tay kẹp rồi!
+
+2
+00:00:03,060 --> 00:00:06,450
+Bây giờ, chúng ta cần lắp nó lên Ultra.
+
+3
+00:00:06,540 --> 00:00:11,300
+Cầm tay kẹp lên, và nhìn này, ở đây có bốn chốt nhô ra.
+
+4
+00:00:12,240 --> 00:00:15,290
+Trên Ultra có hai thanh gá màu cam.
+
+5
+00:00:15,420 --> 00:00:20,110
+Căn thật chính xác các chốt trên tay kẹp với bốn lỗ trên hai thanh này.
+
+6
+00:00:20,500 --> 00:00:25,650
+Khi đã chắc chắn đúng vị trí, đặt cả hai tay lên tay kẹp và ấn nhẹ xuống.
+
+7
+00:00:26,280 --> 00:00:28,940
+Vỗ nhẹ để kiểm tra xem đã gắn chắc chưa.
+
+8
+00:00:28,940 --> 00:00:34,340
+Như các em thấy, giữa tay kẹp và Ultra không có khe hở, cũng không bị lung lay.
+
+9
+00:00:34,340 --> 00:00:37,390
+Nghĩa là tay kẹp đã được lắp thành công.
+
+10
+00:00:37,980 --> 00:00:41,040
+Cuối cùng, nối dây cáp với Ultra.
+
+11
+00:00:41,040 --> 00:00:43,350
+Bước này giống như lúc nãy.
+
+12
+00:00:44,080 --> 00:00:50,530
+Cắm một đầu dây vào chi tiết màu trắng trên tay kẹp, và cắm đầu còn lại vào cổng P1 trên Ultra.
+
+13
+00:00:52,520 --> 00:00:57,160
+Khi tay kẹp đã lắp chắc và dây đã nối đúng, việc lắp đặt đã hoàn thành.
+
