@@ -11,7 +11,7 @@ Chúng ta vẫn cần viết lệnh để mở tay kẹp.
 Ở đây, ta có thể dùng một phím khác để làm việc đó.
 
 4
-00:00:14,780 --> 00:00:20,370
+00:00:14,780 --> 00:00:20,070
 Dùng phím X để thả tay kẹp nhé! Đặt tham số là 0 thì tay kẹp sẽ mở.
 
 5
@@ -59,11 +59,11 @@ Nhấn phím X.
 Tay kẹp mở ra.
 
 16
-00:00:54,860 --> 00:00:59,130
+00:00:54,860 --> 00:00:59,360
 Giờ đến lượt các em, nhưng lần này thử thách khó hơn đấy.
 
 17
-00:00:59,400 --> 00:01:04,770
+00:00:59,400 --> 00:01:04,690
 Điều khiển Ultra chuyển khối màu xanh lá từ khu vực A ở đây sang khu vực B.
 
 18
@@ -71,7 +71,7 @@ Giờ đến lượt các em, nhưng lần này thử thách khó hơn đấy.
 Sau đó đi đến vạch đích.
 
 19
-00:01:07,280 --> 00:01:12,770
+00:01:07,280 --> 00:01:12,830
 Nhiệm vụ: Viết chương trình điều khiển Ultra hoàn thành thử thách bản đồ M2.
 
 20

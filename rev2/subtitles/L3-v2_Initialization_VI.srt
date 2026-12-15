@@ -27,7 +27,7 @@ Tiếp theo, các em không cần viết lệnh nào cả.
 Chỉ cần tải xuống chương trình khởi tạo có sẵn.
 
 8
-00:00:29,920 --> 00:00:33,850
+00:00:29,920 --> 00:00:33,890
 Đầu tiên, hãy xem chi tiết màu trắng có tự quay không.
 
 9
@@ -43,7 +43,7 @@ Khi đó, hãy nhẹ nhàng xoay nó bằng tay.
 Rồi quan sát xem nó có quay về vị trí ban đầu không.
 
 12
-00:00:46,940 --> 00:00:50,810
+00:00:46,940 --> 00:00:50,990
 Nếu nó tự quay về, nghĩa là chương trình khởi tạo đã hoạt động.
 
 13

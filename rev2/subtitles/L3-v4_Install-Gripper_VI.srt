@@ -11,7 +11,7 @@ Bây giờ, chúng ta cần lắp nó lên Ultra.
 Cầm tay kẹp lên, và nhìn này, ở đây có bốn chốt nhô ra.
 
 4
-00:00:12,240 --> 00:00:15,290
+00:00:12,240 --> 00:00:15,420
 Trên Ultra có hai thanh gá màu cam.
 
 5

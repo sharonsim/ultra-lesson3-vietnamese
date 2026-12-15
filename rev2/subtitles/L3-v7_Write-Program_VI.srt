@@ -7,11 +7,11 @@ Bây giờ, chúng ta hãy viết chương trình để kiểm tra xem tay kẹp
 Lần này, ta dùng phím tam giác để điều khiển.
 
 3
-00:00:08,140 --> 00:00:10,530
+00:00:08,140 --> 00:00:10,830
 Đầu tiên, nhập mô-đun.
 
 4
-00:00:10,940 --> 00:00:16,850
+00:00:10,940 --> 00:00:16,070
 Gõ import MA1. Gõ key = get_remote_key()
 
 5

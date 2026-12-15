@@ -11,6 +11,6 @@ Nhìn này, đây là dụng cụ tháo chốt.
 Như vậy, chốt sẽ được tháo ra dễ dàng.
 
 4
-00:00:15,420 --> 00:00:19,800
+00:00:15,420 --> 00:00:19,750
 Bây giờ, các em hãy làm theo các bước trong hướng dẫn để lắp xong tay kẹp nhé.
 

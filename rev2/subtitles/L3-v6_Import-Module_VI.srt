@@ -27,7 +27,7 @@ Lệnh import phải viết ở đầu chương trình, như thế này.
 Có dòng lệnh này, Ultra sẽ điều khiển được tay kẹp.
 
 8
-00:00:30,480 --> 00:00:35,050
+00:00:30,480 --> 00:00:35,100
 Em hiểu rồi! Vậy viết lệnh cho cơ cấu chấp hành như thế nào ạ?
 
 9
@@ -39,7 +39,7 @@ Vì ta dùng nó làm servo, ta dùng hàm set_angle. Đây là lệnh chính.
 Ta nhập một số nguyên làm tham số để quyết định góc quay của servo.
 
 11
-00:00:45,760 --> 00:00:49,830
+00:00:45,760 --> 00:00:50,070
 Số này chỉ được nằm trong khoảng từ 0 đến 180.
 
 12

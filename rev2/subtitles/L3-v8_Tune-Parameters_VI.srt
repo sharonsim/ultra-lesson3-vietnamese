@@ -31,7 +31,7 @@ Sau khi thử, ta thấy khi tham số là 60, Ultra kẹp chắc được khố
 Đổi 30 ở đây thành 60.
 
 9
-00:00:39,160 --> 00:00:42,000
+00:00:39,160 --> 00:00:42,120
 Tải chương trình xuống và xem kết quả.
 
 10
@@ -59,7 +59,7 @@ Hoàn thành nhiệm vụ!
 Các em thử ngay nhé!
 
 16
-00:00:56,360 --> 00:01:02,010
+00:00:56,360 --> 00:01:01,910
 Nhiệm vụ: Chỉnh tham số để Ultra kẹp được chướng ngại vật và di chuyển đến vạch đích.
 
 17

@@ -13,6 +13,8 @@ Walnut Education's AlphaPi Ultra (Python) Lesson 3, localized into Vietnamese fo
 - `elif` is read aloud as "else if". The subtitle and the code still show `elif`.
 - Two-line subtitles now break at a comma or between phrases, never in the middle of a phrase.
 - "v.v." in one subtitle is written out as "và nhiều loại khác", the words the voice says.
+- Livelier delivery (updated later on 15 Dec): 26 lines re-voiced so each one rises and falls like the English original of the same line. Dr. Tony's flat lines went from 19 to 6; Walnut is closer to his original pitch.
+- Full script, English and Vietnamese side by side: [`rev2/Lesson3_Script_English_Vietnamese.xlsx`](https://sharonsim.github.io/ultra-lesson3-vietnamese/rev2/Lesson3_Script_English_Vietnamese.xlsx)
 
 ## Revision of Lesson 3 - 15 Dec 2026
 
