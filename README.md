@@ -4,6 +4,12 @@ Walnut Education's AlphaPi Ultra (Python) Lesson 3, localized into Vietnamese fo
 
 **Play the lesson:** https://sharonsim.github.io/ultra-lesson3-vietnamese/
 
+## Revision of Lesson 3 - 15 Dec 2026
+
+- Livelier voices: Dr. Tony and Woody now rise and fall more like the English originals (from 73% and 58% of the English pitch range to 88% and 79%).
+- Walnut the robot has his own voice, cloned from his English lines.
+- Two subtitles reworded slightly so the voice is clear: "Xong rồi!" and "Tay kẹp chuyển động rồi!".
+
 ## What's here
 
 | Path | What it is |

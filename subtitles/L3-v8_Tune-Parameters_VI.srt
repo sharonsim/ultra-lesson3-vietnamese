@@ -1,13 +1,13 @@
 1
-00:00:00,250 --> 00:00:01,860
+00:00:00,250 --> 00:00:02,100
 Tay kẹp chuyển động rồi!
 
 2
-00:00:01,860 --> 00:00:06,010
+00:00:02,100 --> 00:00:06,580
 Giỏi lắm! Bây giờ, lấy khối màu xanh lá này trong bộ lắp ráp ra.
 
 3
-00:00:06,010 --> 00:00:11,690
+00:00:06,580 --> 00:00:12,520
 Chúng ta cần chỉnh tham số trong set_angle để Ultra kẹp chắc được nó.
 
 4
@@ -23,7 +23,7 @@ Tham số là 0 thì tay kẹp mở rộng nhất, là 80 thì gần như khép 
 Mỗi lần, tăng tham số thêm 10 rồi xem kết quả.
 
 7
-00:00:30,420 --> 00:00:35,570
+00:00:30,420 --> 00:00:35,720
 Sau khi thử, ta thấy khi tham số là 60, Ultra kẹp chắc được khối.
 
 8
@@ -31,7 +31,7 @@ Sau khi thử, ta thấy khi tham số là 60, Ultra kẹp chắc được khố
 Đổi 30 ở đây thành 60.
 
 9
-00:00:39,160 --> 00:00:42,060
+00:00:39,160 --> 00:00:42,000
 Tải chương trình xuống và xem kết quả.
 
 10
@@ -43,7 +43,7 @@ Di chuyển Ultra đến đây.
 Nhấn phím tam giác.
 
 12
-00:00:46,380 --> 00:00:49,070
+00:00:46,380 --> 00:00:48,910
 Tay kẹp giữ chắc chướng ngại vật.
 
 13
@@ -51,15 +51,15 @@ Tay kẹp giữ chắc chướng ngại vật.
 Di chuyển Ultra đến vạch đích.
 
 14
-00:00:52,160 --> 00:00:54,150
+00:00:52,160 --> 00:00:54,160
 Hoàn thành nhiệm vụ!
 
 15
-00:00:54,160 --> 00:00:56,210
+00:00:54,160 --> 00:00:56,180
 Các em thử ngay nhé!
 
 16
-00:00:56,360 --> 00:01:02,020
+00:00:56,360 --> 00:01:02,010
 Nhiệm vụ: Chỉnh tham số để Ultra kẹp được chướng ngại vật và di chuyển đến vạch đích.
 
 17
@@ -71,6 +71,6 @@ Lưu ý: 60 chỉ là giá trị tham khảo sau khi thử.
 Mỗi tay kẹp và servo có thể cần giá trị khác nhau.
 
 19
-00:01:10,360 --> 00:01:13,470
+00:01:10,360 --> 00:01:13,440
 Các em hãy tự thử và chỉnh tham số của mình nhé.
 

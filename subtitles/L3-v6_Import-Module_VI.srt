@@ -7,7 +7,7 @@
 Làm thế nào ạ?
 
 3
-00:00:06,240 --> 00:00:13,790
+00:00:06,240 --> 00:00:13,710
 Cơ cấu chấp hành là chi tiết gắn thêm, các chức năng của nó không có sẵn trong bo mạch chủ, nên ta dùng câu lệnh import.
 
 4
@@ -19,7 +19,7 @@ Với tay kẹp, ta cần nhập mô-đun tên là MA1.
 MA1 là viết tắt của cơ cấu chấp hành đa năng số 1.
 
 6
-00:00:23,020 --> 00:00:26,670
+00:00:23,020 --> 00:00:26,770
 Lệnh import phải viết ở đầu chương trình, như thế này.
 
 7
@@ -27,11 +27,11 @@ Lệnh import phải viết ở đầu chương trình, như thế này.
 Có dòng lệnh này, Ultra sẽ điều khiển được tay kẹp.
 
 8
-00:00:30,480 --> 00:00:34,540
+00:00:30,480 --> 00:00:35,050
 Em hiểu rồi! Vậy viết lệnh cho cơ cấu chấp hành như thế nào ạ?
 
 9
-00:00:35,100 --> 00:00:40,230
+00:00:35,100 --> 00:00:40,620
 Vì ta dùng nó làm servo, ta dùng hàm set_angle. Đây là lệnh chính.
 
 10
@@ -43,11 +43,11 @@ Ta nhập một số nguyên làm tham số để quyết định góc quay củ
 Số này chỉ được nằm trong khoảng từ 0 đến 180.
 
 12
-00:00:50,540 --> 00:00:53,620
+00:00:50,540 --> 00:00:53,610
 Số càng lớn, servo quay càng nhiều.
 
 13
-00:00:54,420 --> 00:00:58,010
+00:00:54,420 --> 00:00:58,040
 Lưu ý: đây là góc quay của chính servo.
 
 14
@@ -59,7 +59,7 @@ Tay kẹp nối với servo qua các khớp nối, nên giá trị này không b
 Với tay kẹp của chúng ta, góc servo nằm trong khoảng từ 0 đến 80.
 
 16
-00:01:10,580 --> 00:01:13,440
+00:01:10,580 --> 00:01:13,580
 Khi là 0, tay kẹp mở rộng nhất.
 
 17
@@ -71,6 +71,6 @@ Khi là 80, tay kẹp gần như khép lại.
 Em hiểu rồi!
 
 19
-00:01:18,880 --> 00:01:21,360
+00:01:18,880 --> 00:01:22,480
 Thật không? Để thầy kiểm tra em nhé!
 

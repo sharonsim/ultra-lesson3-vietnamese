@@ -1,41 +1,41 @@
 1
-00:00:00,250 --> 00:00:03,890
+00:00:00,250 --> 00:00:03,840
 Oa, có tay kẹp trông Ultra ngầu hơn hẳn!
 
 2
-00:00:04,080 --> 00:00:04,520
+00:00:04,080 --> 00:00:04,530
 Đúng vậy.
 
 3
-00:00:04,520 --> 00:00:09,100
+00:00:04,530 --> 00:00:09,100
 Nhưng trước khi lập trình, chúng ta cần tìm hiểu một chi tiết quan trọng.
 
 4
-00:00:09,100 --> 00:00:10,640
+00:00:09,100 --> 00:00:10,750
 Nhìn chi tiết màu trắng này.
 
 5
-00:00:10,640 --> 00:00:15,360
+00:00:10,750 --> 00:00:15,710
 Đây là cơ cấu chấp hành đa năng, có nhiệm vụ đóng và mở tay kẹp.
 
 6
-00:00:16,540 --> 00:00:19,650
+00:00:16,540 --> 00:00:20,260
 Cơ cấu chấp hành đa năng? Đó là gì ạ?
 
 7
-00:00:20,260 --> 00:00:24,040
+00:00:20,260 --> 00:00:24,050
 Cơ cấu chấp hành biến lệnh của bo mạch chủ thành hành động.
 
 8
-00:00:24,660 --> 00:00:30,370
+00:00:24,660 --> 00:00:30,120
 Bo mạch chủ giống như bộ não của Ultra, còn cơ cấu chấp hành giống như tay và chân.
 
 9
-00:00:30,620 --> 00:00:34,720
+00:00:30,620 --> 00:00:34,640
 Bộ não ra lệnh, tay chân biến lệnh đó thành hành động thật.
 
 10
-00:00:36,460 --> 00:00:42,080
+00:00:36,460 --> 00:00:42,030
 Chi tiết màu trắng này gọi là cơ cấu chấp hành đa năng, vì nó có thể dùng theo nhiều cách.
 
 11
@@ -43,14 +43,14 @@ Chi tiết màu trắng này gọi là cơ cấu chấp hành đa năng, vì nó
 Dựa vào cách chuyển động, cơ cấu chấp hành được chia thành động cơ, động cơ servo, thanh đẩy, xi-lanh thủy lực, v.v.
 
 12
-00:00:51,840 --> 00:00:56,700
+00:00:51,840 --> 00:00:56,740
 Cơ cấu chấp hành đa năng này có thể dùng làm động cơ servo hoặc động cơ thường.
 
 13
-00:00:56,740 --> 00:01:02,510
+00:00:56,740 --> 00:01:02,530
 Hôm nay, chúng ta sẽ dùng nó làm động cơ servo, vì đóng mở tay kẹp cần độ chính xác.
 
 14
-00:01:03,220 --> 00:01:04,960
+00:01:03,220 --> 00:01:05,390
 À, ra là vậy!
 
